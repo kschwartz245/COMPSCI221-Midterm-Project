@@ -1,6 +1,6 @@
 using System;
 
-namespace Notes
+namespace COMPSCI221_Midterm
 {
     internal class Inventory
     {
